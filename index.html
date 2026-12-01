@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário de inscrição | Trilhas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="form-area">
+      <header class="form-header">
+        <h1>Formulário de inscrição</h1>
+        <p>Preencha os dados abaixo para fazer sua inscrição no Programa Trilhas.</p>
+      </header>
+
+      <form id="signup-form" novalidate>
+        <fieldset class="form-section">
+          <legend>Informações do participante</legend>
+
+          <div class="form-control">
+            <label for="nome">Nome completo</label>
+            <input class="field" type="text" id="nome" name="nome" placeholder="Maria Silva" autocomplete="name" aria-describedby="nome-error">
+            <span class="error-text" id="nome-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-control">
+            <label for="nascimento">Data de nascimento</label>
+            <input class="field" type="text" id="nascimento" name="nascimento" placeholder="dd/mm/aaaa" inputmode="numeric" maxlength="10" autocomplete="bday" aria-describedby="nascimento-error">
+            <span class="error-text" id="nascimento-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-control">
+            <label for="cpf">CPF</label>
+            <input class="field" type="text" id="cpf" name="cpf" placeholder="000.000.000-00" inputmode="numeric" maxlength="14" aria-describedby="cpf-error">
+            <span class="error-text" id="cpf-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-control">
+            <label for="sexo">Sexo</label>
+            <select class="field field-select" id="sexo" name="sexo" required aria-describedby="sexo-error">
+              <option value="" selected disabled>Selecione</option>
+              <option value="feminino">Feminino</option>
+              <option value="masculino">Masculino</option>
+              <option value="outro">Outro</option>
+              <option value="nao-informar">Prefiro não informar</option>
+            </select>
+            <span class="error-text" id="sexo-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-control">
+            <label for="email">E-mail</label>
+            <input class="field" type="email" id="email" name="email" placeholder="seuemail@exemplo.com" autocomplete="email" aria-describedby="email-error">
+            <span class="error-text" id="email-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-control">
+            <label for="telefone">Telefone</label>
+            <input class="field" type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" inputmode="numeric" maxlength="15" autocomplete="tel-national" aria-describedby="telefone-error">
+            <span class="error-text" id="telefone-error" aria-live="polite"></span>
+          </div>
+        </fieldset>
+
+        <div class="form-control">
+          <label class="checkbox" for="termos">
+            <input type="checkbox" id="termos" name="termos" aria-describedby="termos-error">
+            <span class="checkbox-box" aria-hidden="true"></span>
+            <span class="checkbox-label">
+              Declaro que li e concordo com os <a href="#">Termos e Condições</a>
+              e com a <a href="#">Política de Privacidade</a>.
+            </span>
+          </label>
+          <span class="error-text" id="termos-error" aria-live="polite"></span>
+        </div>
+
+        <div class="form-actions">
+          <button type="reset" class="btn btn-outline">Cancelar</button>
+          <button type="submit" class="btn btn-primary">Fazer inscrição</button>
+        </div>
+
+        <p class="form-success" id="form-success" role="status" hidden>
+          Inscrição realizada com sucesso! Em breve você receberá um e-mail de confirmação.
+        </p>
+      </form>
+    </section>
+
+    <aside class="brand-panel">
+      <div class="brand-content">
+        <img class="illustration" src="assets/illustration.svg" alt="Ilustração de um estudante sentado sobre livros usando um notebook" width="500" height="500">
+        <img class="logo" src="assets/logo-trilhas-inova.svg" alt="Trilhas | Inova Maranhão" width="213" height="27">
+      </div>
+    </aside>
+  </main>
+
+</body>
+</html>
